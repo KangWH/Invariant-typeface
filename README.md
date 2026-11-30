@@ -38,7 +38,7 @@ Dafny operators and quantifiers are substituted with mathematical symbols (with 
 | `<=` / `>=` | `≤` / `≥` | Less/Greater than or equal to |
 | `==` / `!=` | `⩵` / `≠` | Equality / Inequality |
 | `==>` / `<==` / `<==>` | `⇒` / `⇐` / `⇔` | Implication / Reverse implication / Equivalence |
-| `->` / `-->` / `=>` | `→` / `⟶` / `↦` | Function types / Lambda & case mapping |
+| `->` / `=>` | `→` / `↦` | Function types / Lambda & case mapping |
 | `::` / `:=` / `:\|` / `:-` | `∷` / `≔` / `:∣` / `:-` | Quantifier separator / Assignment / Such-that / Elephant operator |
 | `&&` / `\|\|` | `∧` / `∨` | Logical AND / OR / NOT (context-aware) |
 | `<<` / `>>` | `≪` / `≫` | Bitwise shift operators |
