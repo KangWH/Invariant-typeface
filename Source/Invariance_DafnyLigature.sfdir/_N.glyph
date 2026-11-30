@@ -1,0 +1,26 @@
+StartChar: N
+Encoding: 78 78 46
+GlifName: N_
+Width: 600
+Flags: W
+HStem: 0 21G<68 156 454.588 550> 687 20G<68 164.391 463 550>
+VStem: 68 88<0 531> 463 87<175 707>
+LayerCount: 2
+Fore
+SplineSet
+550 707 m 1
+ 550 0 l 1
+ 466 0 l 1
+ 163 531 l 1
+ 156 531 l 1
+ 156 0 l 1
+ 68 0 l 1
+ 68 707 l 1
+ 153 707 l 1
+ 456 175 l 1
+ 463 175 l 1
+ 463 707 l 1
+ 550 707 l 1
+EndSplineSet
+Validated: 1
+EndChar

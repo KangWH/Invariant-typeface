@@ -1,0 +1,21 @@
+StartChar: seven
+Encoding: 55 55 23
+GlifName: seven
+Width: 600
+Flags: W
+HStem: 0 21G<114 216.336> 629 78<64 438>
+LayerCount: 2
+Fore
+SplineSet
+114 0 m 1
+ 438 624 l 1
+ 438 629 l 1
+ 64 629 l 1
+ 64 707 l 1
+ 529 707 l 1
+ 529 625 l 1
+ 206 0 l 1
+ 114 0 l 1
+EndSplineSet
+Validated: 1
+EndChar

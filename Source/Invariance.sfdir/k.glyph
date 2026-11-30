@@ -1,0 +1,27 @@
+StartChar: k
+Encoding: 107 107 75
+GlifName: k
+Width: 600
+Flags: W
+HStem: 0 21G<79 163 439.385 563> 510 20G<419.923 546> 687 20G<79 163>
+VStem: 79 84<0 198 296 707>
+LayerCount: 2
+Fore
+SplineSet
+79 0 m 1
+ 79 707 l 1
+ 163 707 l 1
+ 163 296 l 1
+ 173 296 l 1
+ 443 530 l 1
+ 546 530 l 1
+ 299 310 l 1
+ 563 0 l 1
+ 456 0 l 1
+ 240 260 l 1
+ 163 198 l 1
+ 163 0 l 1
+ 79 0 l 1
+EndSplineSet
+Validated: 1
+EndChar

@@ -1,0 +1,35 @@
+StartChar: equivalent
+Encoding: 131 -1 99
+GlifName: equivalent
+Width: 2400
+Flags: W
+HStem: -1 21G<379.064 419.755 1979.25 2020> 188 78<318 2081> 354 77<318 2082>
+LayerCount: 2
+Fore
+SplineSet
+2000 -1 m 1
+ 1945 52 l 1
+ 2081 188 l 1
+ 318 188 l 1
+ 454 52 l 1
+ 399 -1 l 1
+ 89 310 l 1
+ 399 620 l 1
+ 454 566 l 1
+ 318 431 l 1
+ 2082 431 l 1
+ 1945 566 l 1
+ 2000 620 l 1
+ 2311 310 l 1
+ 2000 -1 l 1
+196 310 m 1
+ 240 266 l 1
+ 2159 266 l 1
+ 2203 310 l 1
+ 2159 354 l 1
+ 240 354 l 1
+ 196 310 l 1
+EndSplineSet
+Validated: 1
+Ligature2: "'dlig' +x4THWMCsxqkA +1WnHTMeQ +t3zS9AAA +uzjHkAAA +yHDWjAAA 0-1" less equal equal greater
+EndChar

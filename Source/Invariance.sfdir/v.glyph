@@ -1,0 +1,21 @@
+StartChar: v
+Encoding: 118 118 86
+GlifName: v
+Width: 600
+Flags: W
+HStem: 0 21G<249.104 350.896> 510 20G<60.5 159.388 440.659 539.5>
+LayerCount: 2
+Fore
+SplineSet
+539.5 530 m 1
+ 343.5 0 l 1
+ 256.5 0 l 1
+ 60.5 530 l 1
+ 152.5 530 l 1
+ 297.5 109 l 1
+ 303.5 109 l 1
+ 447.5 530 l 1
+ 539.5 530 l 1
+EndSplineSet
+Validated: 1
+EndChar

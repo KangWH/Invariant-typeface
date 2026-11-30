@@ -1,0 +1,18 @@
+StartChar: comma
+Encoding: 44 44 12
+GlifName: comma
+Width: 600
+Flags: W
+HStem: -200 265<244 283>
+VStem: 190 169
+LayerCount: 2
+Fore
+SplineSet
+359 65 m 1
+ 283 -200 l 1
+ 190 -200 l 1
+ 244 65 l 1
+ 359 65 l 1
+EndSplineSet
+Validated: 1
+EndChar

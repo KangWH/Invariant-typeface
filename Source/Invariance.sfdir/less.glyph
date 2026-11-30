@@ -1,0 +1,21 @@
+StartChar: less
+Encoding: 60 60 28
+GlifName: less
+Width: 600
+Flags: W
+HStem: 512 20G<484.531 524>
+LayerCount: 2
+Fore
+SplineSet
+78 247 m 1
+ 78 306 l 1
+ 524 532 l 1
+ 524 441 l 1
+ 186 279 l 1
+ 186 273 l 1
+ 524 112 l 1
+ 524 21 l 1
+ 78 247 l 1
+EndSplineSet
+Validated: 1
+EndChar

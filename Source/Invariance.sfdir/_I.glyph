@@ -1,0 +1,26 @@
+StartChar: I
+Encoding: 73 73 41
+GlifName: I_
+Width: 600
+Flags: W
+HStem: 0 78<100 258 346 500> 629 78<100 258 346 500>
+VStem: 258 88<78 629>
+LayerCount: 2
+Fore
+SplineSet
+100 629 m 1
+ 100 707 l 1
+ 500 707 l 1
+ 500 629 l 1
+ 346 629 l 1
+ 346 78 l 1
+ 500 78 l 1
+ 500 0 l 1
+ 100 0 l 1
+ 100 78 l 1
+ 258 78 l 1
+ 258 629 l 1
+ 100 629 l 1
+EndSplineSet
+Validated: 1
+EndChar

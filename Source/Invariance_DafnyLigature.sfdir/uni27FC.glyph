@@ -1,0 +1,29 @@
+StartChar: uni27FC
+Encoding: 177 10236 145
+GlifName: uni27F_C_
+Width: 1200
+Flags: W
+HStem: 241 77<146 1014> 510 20G<889.63 930>
+VStem: 60 86<41 241 318 518>
+LayerCount: 2
+Fore
+SplineSet
+910 29 m 1
+ 855 82 l 1
+ 1014 241 l 1
+ 146 241 l 1
+ 146 41 l 1
+ 60 41 l 1
+ 60 518 l 1
+ 146 518 l 1
+ 146 318 l 1
+ 1014 318 l 1
+ 855 476 l 1
+ 910 530 l 1
+ 1160 280 l 1
+ 910 29 l 1
+EndSplineSet
+Validated: 1
+LCarets2: 1 0
+Ligature2: "'dlig' +x4THWMCsxqkA +1WnHTMeQ +t3zS9AAA +uzjHkAAA +yHDWjAAA 0-1" equal greater
+EndChar

@@ -1,0 +1,23 @@
+StartChar: Z
+Encoding: 90 90 58
+GlifName: Z_
+Width: 600
+Flags: W
+HStem: 0 78<163 547> 629 78<54 438>
+LayerCount: 2
+Fore
+SplineSet
+58 0 m 1
+ 58 63 l 1
+ 438 629 l 1
+ 54 629 l 1
+ 54 707 l 1
+ 543 707 l 1
+ 543 644 l 1
+ 163 78 l 1
+ 547 78 l 1
+ 547 0 l 1
+ 58 0 l 1
+EndSplineSet
+Validated: 1
+EndChar

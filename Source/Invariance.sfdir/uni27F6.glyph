@@ -1,0 +1,23 @@
+StartChar: uni27F6
+Encoding: 176 10230 144
+GlifName: uni27F_6
+Width: 1200
+Flags: W
+HStem: 241 77<60 1014> 510 20G<889.63 930>
+LayerCount: 2
+Fore
+SplineSet
+910 29 m 1
+ 855 82 l 1
+ 1014 241 l 1
+ 60 241 l 1
+ 60 318 l 1
+ 1014 318 l 1
+ 855 476 l 1
+ 910 530 l 1
+ 1160 280 l 1
+ 910 29 l 1
+EndSplineSet
+Validated: 1
+LCarets2: 1 0
+EndChar

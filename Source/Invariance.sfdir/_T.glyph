@@ -1,0 +1,22 @@
+StartChar: T
+Encoding: 84 84 52
+GlifName: T_
+Width: 600
+Flags: W
+HStem: 0 21G<256.5 345.5> 629 78<53.5 256.5 345.5 546.5>
+VStem: 256.5 89<0 629>
+LayerCount: 2
+Fore
+SplineSet
+53.5 629 m 1
+ 53.5 707 l 1
+ 546.5 707 l 1
+ 546.5 629 l 1
+ 345.5 629 l 1
+ 345.5 0 l 1
+ 256.5 0 l 1
+ 256.5 629 l 1
+ 53.5 629 l 1
+EndSplineSet
+Validated: 1
+EndChar

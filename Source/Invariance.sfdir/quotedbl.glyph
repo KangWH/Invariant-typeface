@@ -1,0 +1,23 @@
+StartChar: quotedbl
+Encoding: 34 34 2
+GlifName: quotedbl
+Width: 600
+Flags: W
+HStem: 443 264<148.5 245.5 354.5 451.5>
+VStem: 148.5 97<443 707> 354.5 97<443 707>
+LayerCount: 2
+Fore
+SplineSet
+245.5 707 m 1
+ 245.5 443 l 1
+ 148.5 443 l 1
+ 148.5 707 l 1
+ 245.5 707 l 1
+451.5 707 m 1
+ 451.5 443 l 1
+ 354.5 443 l 1
+ 354.5 707 l 1
+ 451.5 707 l 1
+EndSplineSet
+Validated: 1
+EndChar

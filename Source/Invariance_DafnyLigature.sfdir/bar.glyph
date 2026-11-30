@@ -1,0 +1,17 @@
+StartChar: bar
+Encoding: 124 124 92
+GlifName: bar
+Width: 600
+Flags: W
+VStem: 257 86<-100 807>
+LayerCount: 2
+Fore
+SplineSet
+343 807 m 5
+ 343 -100 l 5
+ 257 -100 l 5
+ 257 807 l 5
+ 343 807 l 5
+EndSplineSet
+Validated: 1
+EndChar

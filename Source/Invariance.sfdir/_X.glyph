@@ -1,0 +1,27 @@
+StartChar: X
+Encoding: 88 88 56
+GlifName: X_
+Width: 600
+Flags: W
+HStem: 0 21G<18 133.308 465.762 582> 687 20G<18 133.986 466.014 582>
+LayerCount: 2
+Fore
+SplineSet
+122 707 m 1
+ 297 415 l 1
+ 303 415 l 1
+ 478 707 l 1
+ 582 707 l 1
+ 365 354 l 1
+ 582 0 l 1
+ 478 0 l 1
+ 303 286 l 1
+ 297 286 l 1
+ 121 0 l 1
+ 18 0 l 1
+ 240 354 l 1
+ 18 707 l 1
+ 122 707 l 1
+EndSplineSet
+Validated: 1
+EndChar

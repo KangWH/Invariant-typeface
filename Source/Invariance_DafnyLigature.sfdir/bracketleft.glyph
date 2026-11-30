@@ -1,0 +1,22 @@
+StartChar: bracketleft
+Encoding: 91 91 59
+GlifName: bracketleft
+Width: 600
+Flags: W
+HStem: -199 70<307 524> 668 69<307 524>
+VStem: 227 80<-129 668>
+LayerCount: 2
+Fore
+SplineSet
+227 -199 m 1
+ 227 737 l 1
+ 524 737 l 1
+ 524 668 l 1
+ 307 668 l 1
+ 307 -129 l 1
+ 524 -129 l 1
+ 524 -199 l 1
+ 227 -199 l 1
+EndSplineSet
+Validated: 1
+EndChar

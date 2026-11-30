@@ -1,0 +1,28 @@
+StartChar: impliedby
+Encoding: 129 -1 97
+GlifName: impliedby
+Width: 1800
+Flags: W
+HStem: -1 21G<379.064 419.755> 188 78<318 1740> 354 77<318 1740>
+LayerCount: 2
+Fore
+SplineSet
+399 -1 m 1
+ 89 310 l 1
+ 399 620 l 1
+ 454 566 l 1
+ 318 431 l 1
+ 1740 431 l 1
+ 1740 354 l 1
+ 240 354 l 1
+ 196 310 l 1
+ 240 266 l 1
+ 1740 266 l 1
+ 1740 188 l 1
+ 318 188 l 1
+ 454 52 l 1
+ 399 -1 l 1
+EndSplineSet
+Validated: 1
+Ligature2: "'dlig' +x4THWMCsxqkA +1WnHTMeQ +t3zS9AAA +uzjHkAAA +yHDWjAAA 0-1" less equal equal
+EndChar

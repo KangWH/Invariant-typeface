@@ -1,0 +1,17 @@
+StartChar: hyphen
+Encoding: 45 45 13
+GlifName: hyphen
+Width: 600
+Flags: W
+HStem: 264 77<60 540>
+LayerCount: 2
+Fore
+SplineSet
+540 341 m 1
+ 540 264 l 1
+ 60 264 l 1
+ 60 341 l 1
+ 540 341 l 1
+EndSplineSet
+Validated: 1
+EndChar

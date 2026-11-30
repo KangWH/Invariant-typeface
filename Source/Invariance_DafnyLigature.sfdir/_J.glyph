@@ -1,0 +1,22 @@
+StartChar: J
+Encoding: 74 74 42
+GlifName: J_
+Width: 600
+Flags: W
+HStem: -10 78<211.092 354.064> 687 20G<399 488>
+VStem: 82 87<107.373 167> 399 89<116.469 707>
+LayerCount: 2
+Fore
+SplineSet
+399 707 m 1
+ 488 707 l 1
+ 488 202 l 2
+ 488 66 407 -10 284 -10 c 0
+ 167 -10 82 58 82 167 c 1
+ 169 167 l 1
+ 169 107 218 68 284 68 c 0
+ 357 68 399 114 399 202 c 2
+ 399 707 l 1
+EndSplineSet
+Validated: 1
+EndChar

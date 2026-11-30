@@ -1,0 +1,27 @@
+StartChar: greaterequal
+Encoding: 128 8805 96
+GlifName: greaterequal
+Width: 600
+Flags: W
+HStem: 33 79<78 524>
+LayerCount: 2
+Fore
+SplineSet
+78 33 m 1
+ 78 112 l 1
+ 524 112 l 1
+ 524 33 l 1
+ 78 33 l 1
+524 325 m 1
+ 78 166 l 1
+ 78 251 l 1
+ 386 352 l 1
+ 386 356 l 1
+ 78 457 l 1
+ 78 542 l 1
+ 524 383 l 1
+ 524 325 l 1
+EndSplineSet
+Validated: 1
+Ligature2: "'dlig' +x4THWMCsxqkA +1WnHTMeQ +t3zS9AAA +uzjHkAAA +yHDWjAAA 0-1" greater equal
+EndChar

@@ -1,0 +1,31 @@
+StartChar: greater_greater
+Encoding: 180 -1 148
+GlifName: greater_greater
+Width: 600
+Flags: W
+HStem: 512 20G<-114 -74.531 296 335.469>
+LayerCount: 2
+Fore
+SplineSet
+332 247 m 1
+ -114 21 l 1
+ -114 112 l 1
+ 224 273 l 1
+ 224 279 l 1
+ -114 441 l 1
+ -114 532 l 1
+ 332 306 l 1
+ 332 247 l 1
+742 247 m 1
+ 296 21 l 1
+ 296 112 l 1
+ 634 273 l 1
+ 634 279 l 1
+ 296 441 l 1
+ 296 532 l 1
+ 742 306 l 1
+ 742 247 l 1
+EndSplineSet
+Validated: 1
+LCarets2: 1 300
+EndChar

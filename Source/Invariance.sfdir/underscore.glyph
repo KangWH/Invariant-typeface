@@ -1,0 +1,22 @@
+StartChar: underscore
+Encoding: 95 95 63
+GlifName: underscore
+Width: 600
+Flags: W
+HStem: -77 77<60 540>
+LayerCount: 2
+Fore
+SplineSet
+540 0 m 1
+ 540 -77 l 1
+ 60 -77 l 1
+ 60 0 l 1
+ 540 0 l 1
+540 0 m 1
+ 540 -77 l 1
+ 60 -77 l 1
+ 60 0 l 1
+ 540 0 l 1
+EndSplineSet
+Validated: 5
+EndChar

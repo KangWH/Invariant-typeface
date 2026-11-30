@@ -1,0 +1,35 @@
+StartChar: neq
+Encoding: 133 -1 101
+GlifName: neq
+Width: 600
+Flags: W
+HStem: 136 76<60 220.983 317.787 540> 341 77<60 275.989 373.305 540> 690 20G<369.634 452>
+LayerCount: 2
+Fore
+SplineSet
+60 136 m 1
+ 60 212 l 1
+ 241.375976562 212 l 1
+ 275.989257812 341 l 1
+ 60 341 l 1
+ 60 418 l 1
+ 296.650390625 418 l 1
+ 375 710 l 1
+ 452 710 l 1
+ 373.3046875 418 l 1
+ 540 418 l 1
+ 540 341 l 1
+ 352.552734375 341 l 1
+ 317.787109375 212 l 1
+ 540 212 l 1
+ 540 136 l 1
+ 297.3046875 136 l 1
+ 224 -136 l 1
+ 148 -136 l 1
+ 220.983398438 136 l 1
+ 60 136 l 1
+EndSplineSet
+Validated: 1
+LCarets2: 1 0
+Ligature2: "'dlig' +x4THWMCsxqkA +1WnHTMeQ +t3zS9AAA +uzjHkAAA +yHDWjAAA 0-1" exclam equal
+EndChar

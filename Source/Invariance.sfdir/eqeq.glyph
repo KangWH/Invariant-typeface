@@ -1,0 +1,22 @@
+StartChar: eqeq
+Encoding: 132 -1 100
+GlifName: eqeq
+Width: 600
+Flags: W
+HStem: 136 76<60 540> 341 77<60 540>
+LayerCount: 2
+Fore
+SplineSet
+60 341 m 1
+ 60 418 l 1
+ 540 418 l 1
+ 540 341 l 1
+ 60 341 l 1
+60 136 m 1
+ 60 212 l 1
+ 540 212 l 1
+ 540 136 l 1
+ 60 136 l 1
+EndSplineSet
+Validated: 1
+EndChar

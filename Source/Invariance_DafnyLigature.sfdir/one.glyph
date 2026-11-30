@@ -1,0 +1,26 @@
+StartChar: one
+Encoding: 49 49 17
+GlifName: one
+Width: 600
+Flags: W
+HStem: 0 71<111 273 360 514> 687 20G<242.434 360>
+VStem: 273 87<71 615>
+LayerCount: 2
+Fore
+SplineSet
+360 707 m 1
+ 360 71 l 1
+ 514 71 l 1
+ 514 0 l 1
+ 111 0 l 1
+ 111 71 l 1
+ 273 71 l 1
+ 273 615 l 1
+ 269 615 l 1
+ 111 511 l 1
+ 111 601 l 1
+ 273 707 l 1
+ 360 707 l 1
+EndSplineSet
+Validated: 1
+EndChar

@@ -1,0 +1,21 @@
+StartChar: asciicircum
+Encoding: 94 94 62
+GlifName: asciicircum
+Width: 600
+Flags: W
+HStem: 387 299
+LayerCount: 2
+Fore
+SplineSet
+80 387 m 1
+ 253 686 l 1
+ 347 686 l 1
+ 520 387 l 1
+ 427 387 l 1
+ 303 611 l 1
+ 299 611 l 1
+ 173 387 l 1
+ 80 387 l 1
+EndSplineSet
+Validated: 1
+EndChar

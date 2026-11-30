@@ -1,0 +1,27 @@
+StartChar: lessequal
+Encoding: 127 8804 95
+GlifName: lessequal
+Width: 600
+Flags: W
+HStem: 33 79<78 524>
+LayerCount: 2
+Fore
+SplineSet
+524 33 m 1
+ 78 33 l 1
+ 78 112 l 1
+ 524 112 l 1
+ 524 33 l 1
+78 325 m 1
+ 78 383 l 1
+ 524 542 l 1
+ 524 457 l 1
+ 216 356 l 1
+ 216 352 l 1
+ 524 251 l 1
+ 524 166 l 1
+ 78 325 l 1
+EndSplineSet
+Validated: 1
+Ligature2: "'dlig' +x4THWMCsxqkA +1WnHTMeQ +t3zS9AAA +uzjHkAAA +yHDWjAAA 0-1" less equal
+EndChar

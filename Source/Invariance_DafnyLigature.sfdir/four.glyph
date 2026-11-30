@@ -1,0 +1,30 @@
+StartChar: four
+Encoding: 52 52 20
+GlifName: four
+Width: 600
+Flags: W
+HStem: 0 21G<380 464> 145 77<131 380 464 562> 687 20G<315.163 414>
+VStem: 380 84<0 145 222 442>
+LayerCount: 2
+Fore
+SplineSet
+37 145 m 1
+ 37 217 l 1
+ 327 707 l 1
+ 414 707 l 1
+ 131 228 l 1
+ 131 222 l 1
+ 380 222 l 1
+ 380 442 l 1
+ 464 442 l 1
+ 464 222 l 1
+ 562 222 l 1
+ 562 145 l 1
+ 464 145 l 1
+ 464 0 l 1
+ 380 0 l 1
+ 380 145 l 1
+ 37 145 l 1
+EndSplineSet
+Validated: 1
+EndChar

@@ -1,0 +1,26 @@
+StartChar: plus
+Encoding: 43 43 11
+GlifName: plus
+Width: 600
+Flags: W
+HStem: 237 79<60 260 340 540>
+VStem: 260 80<48 237 316 505>
+LayerCount: 2
+Fore
+SplineSet
+260 48 m 1
+ 260 237 l 1
+ 60 237 l 1
+ 60 316 l 1
+ 260 316 l 1
+ 260 505 l 1
+ 340 505 l 1
+ 340 316 l 1
+ 540 316 l 1
+ 540 237 l 1
+ 340 237 l 1
+ 340 48 l 1
+ 260 48 l 1
+EndSplineSet
+Validated: 1
+EndChar

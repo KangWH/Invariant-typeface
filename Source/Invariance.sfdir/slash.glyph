@@ -1,0 +1,17 @@
+StartChar: slash
+Encoding: 47 47 15
+GlifName: slash
+Width: 600
+Flags: W
+VStem: 148 304
+LayerCount: 2
+Fore
+SplineSet
+452 740 m 5
+ 224 -106 l 5
+ 148 -106 l 5
+ 375 740 l 5
+ 452 740 l 5
+EndSplineSet
+Validated: 1
+EndChar

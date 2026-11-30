@@ -1,0 +1,17 @@
+StartChar: backslash
+Encoding: 92 92 60
+GlifName: backslash
+Width: 600
+Flags: W
+VStem: 148 304
+LayerCount: 2
+Fore
+SplineSet
+375 -106 m 1
+ 148 740 l 1
+ 224 740 l 1
+ 452 -106 l 1
+ 375 -106 l 1
+EndSplineSet
+Validated: 1
+EndChar

@@ -1,0 +1,27 @@
+StartChar: existential
+Encoding: 137 8707 105
+GlifName: existential
+Width: 600
+Flags: W
+HStem: 0 58<83 454> 334 58<78 454> 649 58<78 454>
+VStem: 454 68<58 334 392 649>
+LayerCount: 2
+Fore
+SplineSet
+522 707 m 1
+ 522 0 l 1
+ 83 0 l 1
+ 83 58 l 1
+ 454 58 l 1
+ 454 334 l 1
+ 78 334 l 1
+ 78 392 l 1
+ 454 392 l 1
+ 454 649 l 1
+ 78 649 l 1
+ 78 707 l 1
+ 522 707 l 1
+EndSplineSet
+Validated: 1
+LCarets2: 6 0 0 0 0 0 0
+EndChar

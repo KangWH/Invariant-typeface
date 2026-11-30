@@ -1,0 +1,26 @@
+StartChar: H
+Encoding: 72 72 40
+GlifName: H_
+Width: 600
+Flags: W
+HStem: 0 21G<62 146 453 538> 315 78<146 453> 687 20G<62 146 453 538>
+VStem: 62 84<0 315 393 707> 453 85<0 315 393 707>
+LayerCount: 2
+Fore
+SplineSet
+62 0 m 1
+ 62 707 l 1
+ 146 707 l 1
+ 146 393 l 1
+ 453 393 l 1
+ 453 707 l 1
+ 538 707 l 1
+ 538 0 l 1
+ 453 0 l 1
+ 453 315 l 1
+ 146 315 l 1
+ 146 0 l 1
+ 62 0 l 1
+EndSplineSet
+Validated: 1
+EndChar

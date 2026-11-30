@@ -1,0 +1,18 @@
+StartChar: grave
+Encoding: 96 96 64
+GlifName: grave
+Width: 600
+Flags: W
+HStem: 603 160
+VStem: 211 180
+LayerCount: 2
+Fore
+SplineSet
+318 603 m 1
+ 211 763 l 1
+ 308 763 l 1
+ 391 603 l 1
+ 318 603 l 1
+EndSplineSet
+Validated: 1
+EndChar

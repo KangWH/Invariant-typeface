@@ -1,0 +1,26 @@
+StartChar: E
+Encoding: 69 69 37
+GlifName: E_
+Width: 600
+Flags: W
+HStem: 0 78<166 522> 315 78<166 494> 629 78<166 517>
+VStem: 78 88<78 315 393 629>
+LayerCount: 2
+Fore
+SplineSet
+78 0 m 1
+ 78 707 l 1
+ 517 707 l 1
+ 517 629 l 1
+ 166 629 l 1
+ 166 393 l 1
+ 494 393 l 1
+ 494 315 l 1
+ 166 315 l 1
+ 166 78 l 1
+ 522 78 l 1
+ 522 0 l 1
+ 78 0 l 1
+EndSplineSet
+Validated: 1
+EndChar

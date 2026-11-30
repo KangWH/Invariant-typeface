@@ -1,0 +1,20 @@
+StartChar: L
+Encoding: 76 76 44
+GlifName: L_
+Width: 600
+Flags: W
+HStem: 0 78<166 534> 687 20G<78 166>
+VStem: 78 88<78 707>
+LayerCount: 2
+Fore
+SplineSet
+78 0 m 1
+ 78 707 l 1
+ 166 707 l 1
+ 166 78 l 1
+ 534 78 l 1
+ 534 0 l 1
+ 78 0 l 1
+EndSplineSet
+Validated: 1
+EndChar
